@@ -5,7 +5,7 @@ export const BRAND = {
   shortName: 'SafarAura',
   tagline: 'Explore • Travel • Discover',
   signature: 'With SafarAura',
-  logo: asset('radhika-logo.jpg'),
+  logo: asset('safaraura-logo.svg'),
   phone: '+91 98250 45678',
   whatsapp: '919825045678',
   email: 'hello@safarauratravels.com',

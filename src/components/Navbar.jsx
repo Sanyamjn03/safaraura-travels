@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Menu, Phone, X, Sparkles } from 'lucide-react';
 import { BRAND } from '../data/travelData';
+import BrandLogo from './BrandLogo';
 import { LUXURY_EASE } from './MotionPrimitives';
 
 const NAV_ITEMS = [
@@ -50,11 +51,7 @@ export default function Navbar({ onOpenInquiry }) {
                 : 'ring-gold-300/90 group-hover:ring-gold-200'
             }`}
           >
-            <img
-              src={BRAND.logo}
-              alt="SafarAura Travels logo"
-              className="w-full h-full object-cover scale-[1.03] group-hover:scale-110 transition-transform duration-500"
-            />
+            <BrandLogo variant="badge" className="w-full h-full group-hover:scale-105 transition-transform duration-500" />
           </div>
           <div className="leading-none">
             <div

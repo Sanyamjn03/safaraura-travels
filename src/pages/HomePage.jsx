@@ -29,6 +29,7 @@ import {
 } from '../data/travelData';
 import PackageCard from '../components/PackageCard';
 import ReviewCard from '../components/ReviewCard';
+import BrandLogo from '../components/BrandLogo';
 import {
   AnimatedCounter,
   LUXURY_EASE,
@@ -406,11 +407,7 @@ export default function HomePage({ onSelectPackage, onOpenInquiry, reviews }) {
               className="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-right-6 bg-ivory rounded-2xl p-4 sm:p-5 border border-gold-400/60 shadow-elevated flex items-center gap-3.5 w-full sm:w-auto sm:max-w-xs"
             >
               <div className="w-14 h-14 rounded-full overflow-hidden ring-2 ring-gold-500/80 shrink-0 bg-[#fdfbf7]">
-                <img
-                  src={BRAND.logo}
-                  alt="SafarAura Travels emblem"
-                  className="w-full h-full object-cover scale-[1.03]"
-                />
+                <BrandLogo variant="badge" className="w-full h-full" />
               </div>
               <div>
                 <div className="font-script text-2xl text-gold-700 leading-none">

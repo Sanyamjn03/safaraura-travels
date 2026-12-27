@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Compass, Crown, Heart, ShieldCheck, Headphones } from 'lucide-react';
 import { BRAND, PROCESS_STEPS, STATS, WHY_CHOOSE } from '../data/travelData';
+import BrandLogo from '../components/BrandLogo';
 import {
   AnimatedCounter,
   Reveal,
@@ -62,12 +63,8 @@ export default function AboutPage({ onOpenInquiry }) {
 
           <Reveal delay={0.14} className="lg:col-span-6 flex justify-center">
             <div className="relative p-6 sm:p-12 rounded-[28px] sm:rounded-[36px] bg-white border border-gold-300/60 shadow-elevated max-w-md w-full text-center">
-              <div className="w-44 h-44 sm:w-64 sm:h-64 mx-auto rounded-full overflow-hidden ring-4 ring-gold-400/60 shadow-gold bg-[#fdfbf7]">
-                <img
-                  src={BRAND.logo}
-                  alt={BRAND.name}
-                  className="w-full h-full object-cover scale-[1.03]"
-                />
+              <div className="w-48 h-48 sm:w-64 sm:h-64 mx-auto rounded-full overflow-hidden ring-2 ring-gold-400/50 shadow-gold bg-[#fdfbf7]">
+                <BrandLogo variant="full" className="w-full h-full" />
               </div>
               <div className="mt-6 font-display text-2xl text-noir-950">
                 {BRAND.name}

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, Mail, MapPin, Phone, Clock } from 'lucide-react';
 import { BRAND } from '../data/travelData';
+import BrandLogo from './BrandLogo';
 
 export default function Footer({ onOpenInquiry }) {
   const [email, setEmail] = useState('');
@@ -56,11 +57,7 @@ export default function Footer({ onOpenInquiry }) {
           <div className="lg:col-span-4">
             <Link to="/" className="inline-flex items-center gap-3.5 group">
               <div className="w-16 h-16 rounded-full overflow-hidden ring-2 ring-gold-400/70 bg-[#fdfbf7] shrink-0 shadow-lg">
-                <img
-                  src={BRAND.logo}
-                  alt={BRAND.name}
-                  className="w-full h-full object-cover scale-[1.03]"
-                />
+                <BrandLogo variant="badge" className="w-full h-full" />
               </div>
               <div>
                 <div className="font-display text-2xl font-semibold text-ivory leading-none">
