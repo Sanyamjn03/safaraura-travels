@@ -1,14 +1,14 @@
 const asset = (name) => `${import.meta.env.BASE_URL}images/${name}`;
 
 export const BRAND = {
-  name: 'Radhika Travel World',
-  shortName: 'Radhika',
+  name: 'SafarAura Travels',
+  shortName: 'SafarAura',
   tagline: 'Explore • Travel • Discover',
-  signature: 'With Radhika',
+  signature: 'With SafarAura',
   logo: asset('radhika-logo.jpg'),
   phone: '+91 98250 45678',
   whatsapp: '919825045678',
-  email: 'hello@radhikatravelworld.com',
+  email: 'hello@safarauratravels.com',
   address: '402, Aurelia Square, SG Highway, Ahmedabad, Gujarat 380054',
   hours: 'Mon – Sun: 9:30 AM – 8:30 PM',
 };
@@ -307,7 +307,7 @@ export const REVIEWS = [
     rating: 5,
     category: 'Honeymoon',
     quote:
-      'Radhika Travel World turned our honeymoon into pure magic. From the surprise floating breakfast and petal-lit villa setup to flawless seaplane timing, we never had to lift a finger once.',
+      'SafarAura Travels turned our honeymoon into pure magic. From the surprise floating breakfast and petal-lit villa setup to flawless seaplane timing, we never had to lift a finger once.',
     tripHighlight: 'Private sunset dolphin cruise & surprise anniversary cake',
     verified: true,
     initials: 'PP',
@@ -321,7 +321,7 @@ export const REVIEWS = [
     rating: 5,
     category: 'Family',
     quote:
-      'Traveling to Europe with parents and kids usually feels stressful, yet Radhika’s team handled Schengen visas, vegetarian meal preferences, and First Class train seats with total grace.',
+      'Traveling to Europe with parents and kids usually feels stressful, yet SafarAura’s team handled Schengen visas, vegetarian meal preferences, and First Class train seats with total grace.',
     tripHighlight: 'Seamless vegetarian dining across Lucerne & Interlaken',
     verified: true,
     initials: 'MS',
@@ -363,7 +363,7 @@ export const REVIEWS = [
     rating: 5,
     category: 'Honeymoon',
     quote:
-      'Our caldera suite in Oia had the exact sunset view we dreamed about for years. Radhika personally checked in twice during our Greece trip—that warmth makes all the difference.',
+      'Our caldera suite in Oia had the exact sunset view we dreamed about for years. The SafarAura team personally checked in twice during our Greece trip—that warmth makes all the difference.',
     tripHighlight: 'Caldera cliff suite & private volcanic catamaran day',
     verified: true,
     initials: 'NJ',
@@ -405,7 +405,7 @@ export const REVIEWS = [
     rating: 5,
     category: 'Honeymoon',
     quote:
-      'Skip-the-line tickets saved us hours in summer queues! The sunrise photographer near the Eiffel Tower and Seine dinner cruise were worth every rupee. Already planning our next trip with Radhika.',
+      'Skip-the-line tickets saved us hours in summer queues! The sunrise photographer near the Eiffel Tower and Seine dinner cruise were worth every rupee. Already planning our next trip with SafarAura Travels.',
     tripHighlight: 'Sunrise couple shoot & Eiffel sparkle dinner cruise',
     verified: true,
     initials: 'RM',

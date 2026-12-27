@@ -29,11 +29,11 @@ export default function AboutPage({ onOpenInquiry }) {
             </div>
             <h1 className="mt-3 font-display text-4xl sm:text-5xl lg:text-6xl font-medium leading-[1.1] text-noir-950">
               Curating Journeys{' '}
-              <span className="italic font-serif text-gold-gradient">With Radhika</span>
+              <span className="italic font-serif text-gold-gradient">With SafarAura</span>
             </h1>
             <p className="mt-5 text-[15.5px] leading-relaxed text-noir-600">
               Born from a genuine passion for discovering beauty across cultures,
-              <span className="font-semibold text-noir-900"> Radhika Travel World</span>{' '}
+              <span className="font-semibold text-noir-900"> SafarAura Travels</span>{' '}
               was founded with a simple promise: every trip should feel effortless,
               deeply personal, and extraordinarily memorable.
             </p>
@@ -108,7 +108,7 @@ export default function AboutPage({ onOpenInquiry }) {
           <SectionHeading
             eyebrow="Our Values"
             title="Why Travelers Choose"
-            accent="Radhika"
+            accent="SafarAura"
             subtitle="Luxury is never just about five-star hotels—it’s about calm, trust, and genuine human warmth."
           />
           <StaggerGrid className="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">

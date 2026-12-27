@@ -179,7 +179,7 @@ export default function HomePage({ onSelectPackage, onOpenInquiry, reviews }) {
               className="mt-4 sm:mt-5 flex flex-wrap items-center gap-2.5 sm:gap-3"
             >
               <span className="font-script text-3xl sm:text-4xl text-gold-300 leading-none">
-                With Radhika
+                With SafarAura
               </span>
               <span className="h-[1px] w-7 sm:w-10 bg-gold-400/60" />
               <span className="text-[10.5px] sm:text-[12px] uppercase tracking-[0.16em] sm:tracking-[0.2em] text-ivory/75">
@@ -383,7 +383,7 @@ export default function HomePage({ onSelectPackage, onOpenInquiry, reviews }) {
         </div>
       </section>
 
-      {/* ==================== WHY RADHIKA TRAVEL WORLD ==================== */}
+      {/* ==================== WHY SAFARAURA TRAVELS ==================== */}
       <section className="max-w-7xl mx-auto px-4 sm:px-8 py-16 sm:py-28">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Editorial Photo Side */}
@@ -391,7 +391,7 @@ export default function HomePage({ onSelectPackage, onOpenInquiry, reviews }) {
             <div className="relative rounded-[30px] overflow-hidden shadow-elevated border border-gold-300/60 aspect-[4/3] lg:aspect-[4/5] bg-cream">
               <img
                 src={`${import.meta.env.BASE_URL}images/about-editorial.jpg`}
-                alt="Curated travel essentials with Radhika Travel World"
+                alt="Curated travel essentials with SafarAura Travels"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-noir-950/45 via-transparent to-transparent" />
@@ -408,13 +408,13 @@ export default function HomePage({ onSelectPackage, onOpenInquiry, reviews }) {
               <div className="w-14 h-14 rounded-full overflow-hidden ring-2 ring-gold-500/80 shrink-0 bg-[#fdfbf7]">
                 <img
                   src={BRAND.logo}
-                  alt="Radhika Travel World emblem"
+                  alt="SafarAura Travels emblem"
                   className="w-full h-full object-cover scale-[1.03]"
                 />
               </div>
               <div>
                 <div className="font-script text-2xl text-gold-700 leading-none">
-                  With Radhika
+                  With SafarAura
                 </div>
                 <div className="text-xs font-semibold text-noir-950 mt-0.5">
                   Personal Care On Every Mile
@@ -430,7 +430,7 @@ export default function HomePage({ onSelectPackage, onOpenInquiry, reviews }) {
           <div className="lg:col-span-7">
             <SectionHeading
               align="left"
-              eyebrow="The Radhika Difference"
+              eyebrow="The SafarAura Difference"
               title="Travel Designed Around"
               accent="Your Story"
               subtitle="We believe a holiday should feel calm before you even pack. Our boutique team blends global luxury partnerships with warm personal care."
@@ -484,7 +484,7 @@ export default function HomePage({ onSelectPackage, onOpenInquiry, reviews }) {
               eyebrow="Verified Guest Love"
               title="Stories From"
               accent="Happy Travelers"
-              subtitle="Over 94% five-star reviews from couples, families, and luxury explorers who traveled with Radhika."
+              subtitle="Over 94% five-star reviews from couples, families, and luxury explorers who traveled with SafarAura Travels."
             />
 
             {/* Carousel Controls */}

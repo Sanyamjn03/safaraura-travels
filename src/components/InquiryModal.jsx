@@ -89,7 +89,7 @@ export default function InquiryModal({ isOpen, initialDestination = '', onClose 
                   <div className="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
                     <a
                       href={`https://wa.me/${BRAND.whatsapp}?text=${encodeURIComponent(
-                        `Hi Radhika Travel World! My name is ${form.name}. I just submitted an inquiry for ${form.destination || 'a holiday'} (${form.travelers}).`
+                        `Hi SafarAura Travels! My name is ${form.name}. I just submitted an inquiry for ${form.destination || 'a holiday'} (${form.travelers}).`
                       )}`}
                       target="_blank"
                       rel="noreferrer"
@@ -153,13 +153,13 @@ export default function InquiryModal({ isOpen, initialDestination = '', onClose 
                         Destination or Package
                       </label>
                       <input
-                        list="rtw-destinations"
+                        list="safaraura-destinations"
                         placeholder="Maldives, Dubai, Switzerland, Bali..."
                         value={form.destination}
                         onChange={(e) => setForm({ ...form, destination: e.target.value })}
                         className="w-full px-4 py-2.5 rounded-xl bg-white border border-sand text-sm text-noir-900 focus:outline-none focus:border-gold-500 transition-colors"
                       />
-                      <datalist id="rtw-destinations">
+                      <datalist id="safaraura-destinations">
                         {PACKAGES.map((p) => (
                           <option key={p.id} value={p.title} />
                         ))}

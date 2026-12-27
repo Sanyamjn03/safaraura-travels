@@ -42,7 +42,7 @@ export default function ContactPage() {
           <Reveal className="lg:col-span-5 space-y-5">
             <div className="rounded-[26px] sm:rounded-[28px] bg-noir-950 text-ivory p-6 sm:p-8 border border-gold-500/30 noir-grain shadow-elevated">
               <div className="font-script text-3xl text-gold-300 leading-none">
-                With Radhika
+                With SafarAura
               </div>
               <h3 className="mt-1 font-display text-2xl font-medium">
                 Direct Concierge Desk
@@ -118,7 +118,7 @@ export default function ContactPage() {
 
               <a
                 href={`https://wa.me/${BRAND.whatsapp}?text=${encodeURIComponent(
-                  'Namaste Radhika Travel World! I would love to discuss a custom holiday.'
+                  'Namaste SafarAura Travels! I would love to discuss a custom holiday.'
                 )}`}
                 target="_blank"
                 rel="noreferrer"

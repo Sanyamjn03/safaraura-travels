@@ -81,7 +81,7 @@ export default function ReviewsPage({ reviews, onAddReview }) {
           eyebrow="Guest Testimonials"
           title="Verified Traveler"
           accent="Reviews"
-          subtitle="Real stories from guests who trusted Radhika Travel World with their honeymoons, milestone celebrations, and family vacations."
+          subtitle="Real stories from guests who trusted SafarAura Travels with their honeymoons, milestone celebrations, and family vacations."
         />
 
         {/* Toast confirmation */}
@@ -241,7 +241,7 @@ export default function ReviewsPage({ reviews, onAddReview }) {
                 Share Your <span className="italic text-gold-gradient">Story</span>
               </h3>
               <p className="mt-1 text-sm text-noir-600">
-                Tell others about your journey with Radhika Travel World.
+                Tell others about your journey with SafarAura Travels.
               </p>
 
               <form onSubmit={handleSubmit} className="mt-6 space-y-4">

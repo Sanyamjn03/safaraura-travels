@@ -27,7 +27,7 @@ export default function Footer({ onOpenInquiry }) {
         <div className="rounded-[24px] sm:rounded-[28px] border border-gold-500/25 bg-noir-900/70 backdrop-blur p-6 sm:p-10 mb-12 sm:mb-16 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
           <div className="max-w-xl">
             <div className="font-script text-3xl text-gold-300 leading-none mb-1">
-              With Radhika
+              With SafarAura
             </div>
             <h3 className="font-display text-2xl sm:text-3xl font-medium text-ivory">
               Ready to turn your next holiday into a{' '}
@@ -64,10 +64,10 @@ export default function Footer({ onOpenInquiry }) {
               </div>
               <div>
                 <div className="font-display text-2xl font-semibold text-ivory leading-none">
-                  Radhika
+                  SafarAura
                 </div>
                 <div className="text-[10.5px] uppercase tracking-[0.28em] text-gold-300 mt-1.5">
-                  Travel World
+                  Travels
                 </div>
                 <div className="text-[11px] text-ivory/50 mt-1 italic font-serif">
                   {BRAND.tagline}
@@ -176,7 +176,7 @@ export default function Footer({ onOpenInquiry }) {
           <div className="flex items-center gap-2">
             <span>Crafted with care</span>
             <span className="text-gold-400">♦</span>
-            <span className="font-script text-lg text-gold-300 leading-none">With Radhika</span>
+            <span className="font-script text-lg text-gold-300 leading-none">With SafarAura</span>
           </div>
         </div>
       </div>

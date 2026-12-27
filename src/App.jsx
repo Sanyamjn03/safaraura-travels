@@ -17,7 +17,7 @@ import ReviewsPage from './pages/ReviewsPage';
 import AboutPage from './pages/AboutPage';
 import ContactPage from './pages/ContactPage';
 
-const STORAGE_KEY = 'rtw_custom_reviews_v1';
+const STORAGE_KEY = 'safaraura_custom_reviews_v1';
 
 function ScrollToTop() {
   const { pathname } = useLocation();

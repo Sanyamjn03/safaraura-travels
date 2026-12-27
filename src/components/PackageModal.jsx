@@ -35,7 +35,7 @@ export default function PackageModal({ pkg, onClose, onInquire }) {
 
   const whatsappUrl = pkg
     ? `https://wa.me/${BRAND.whatsapp}?text=${encodeURIComponent(
-        `Namaste Radhika Travel World! I am interested in the "${pkg.title}" (${pkg.duration}) package starting from ${formatINR(pkg.price)} per person. Please share details & availability.`
+        `Namaste SafarAura Travels! I am interested in the "${pkg.title}" (${pkg.duration}) package starting from ${formatINR(pkg.price)} per person. Please share details & availability.`
       )}`
     : '#';
 

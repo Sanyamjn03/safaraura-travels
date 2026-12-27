@@ -52,7 +52,7 @@ export default function Navbar({ onOpenInquiry }) {
           >
             <img
               src={BRAND.logo}
-              alt="Radhika Travel World logo"
+              alt="SafarAura Travels logo"
               className="w-full h-full object-cover scale-[1.03] group-hover:scale-110 transition-transform duration-500"
             />
           </div>
@@ -62,14 +62,14 @@ export default function Navbar({ onOpenInquiry }) {
                 solidHeader ? 'text-noir-950' : 'text-ivory'
               }`}
             >
-              Radhika
+              SafarAura
             </div>
             <div
               className={`text-[9px] sm:text-[10px] uppercase tracking-[0.22em] sm:tracking-[0.26em] font-medium mt-1 transition-colors ${
                 solidHeader ? 'text-gold-700' : 'text-gold-200'
               }`}
             >
-              Travel World
+              Travels
             </div>
           </div>
         </Link>

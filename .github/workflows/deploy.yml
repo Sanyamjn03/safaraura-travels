@@ -1,4 +1,4 @@
-name: Deploy Radhika Travel World to GitHub Pages
+name: Deploy SafarAura Travels to GitHub Pages
 
 on:
   push:

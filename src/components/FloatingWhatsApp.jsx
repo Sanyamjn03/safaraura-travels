@@ -6,7 +6,7 @@ export default function FloatingWhatsApp() {
   return (
     <motion.a
       href={`https://wa.me/${BRAND.whatsapp}?text=${encodeURIComponent(
-        'Namaste Radhika Travel World! I would like to plan a luxury trip.'
+        'Namaste SafarAura Travels! I would like to plan a luxury trip.'
       )}`}
       target="_blank"
       rel="noreferrer"
