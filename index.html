@@ -19,7 +19,7 @@
   <body class="bg-ivory text-noir-900 antialiased selection:bg-gold-200 selection:text-noir-950">
     <div id="root"></div>
     <script>
-      // Restore clean URL from GitHub Pages 404.html redirect
+      // Restore clean URL from GitHub Pages 404.html redirect & upgrade old #/ links
       (function (l) {
         if (l.search[1] === '/') {
           var decoded = l.search
@@ -33,6 +33,12 @@
             null,
             null,
             l.pathname.slice(0, -1) + decoded + l.hash
+          );
+        } else if (l.hash && l.hash.indexOf('#/') === 0) {
+          window.history.replaceState(
+            null,
+            null,
+            l.pathname.replace(/\/$/, '') + l.hash.slice(1)
           );
         }
       })(window.location);
