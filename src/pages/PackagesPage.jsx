@@ -119,31 +119,33 @@ export default function PackagesPage({ onSelectPackage, onOpenInquiry }) {
             </div>
           </div>
 
-          {/* Animated Category Chips */}
-          <div className="mt-5 pt-5 border-t border-sand/60 flex flex-wrap items-center gap-2">
-            {CATEGORIES.map((cat) => {
-              const active = category === cat.id;
-              return (
-                <button
-                  key={cat.id}
-                  onClick={() => handleCategoryChange(cat.id)}
-                  className={`relative px-4 py-2 rounded-full text-xs sm:text-[13px] font-semibold transition-colors cursor-pointer ${
-                    active ? 'text-noir-950' : 'text-noir-600 hover:text-noir-950 bg-cream/50'
-                  }`}
-                >
-                  {active && (
-                    <motion.span
-                      layoutId="pkg-page-filter-pill"
-                      transition={{ duration: 0.32, ease: LUXURY_EASE }}
-                      className="absolute inset-0 rounded-full bg-gold-gradient shadow-sm"
-                    />
-                  )}
-                  <span className="relative z-10">{cat.label}</span>
-                </button>
-              );
-            })}
+          {/* Animated Category Chips — swipeable row on mobile */}
+          <div className="mt-5 pt-4 sm:pt-5 border-t border-sand/60 flex flex-col sm:flex-row sm:items-center gap-3">
+            <div className="-mx-2 px-2 sm:mx-0 sm:px-0 flex flex-nowrap sm:flex-wrap items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
+              {CATEGORIES.map((cat) => {
+                const active = category === cat.id;
+                return (
+                  <button
+                    key={cat.id}
+                    onClick={() => handleCategoryChange(cat.id)}
+                    className={`relative px-4 py-2 rounded-full text-[12px] sm:text-[13px] font-semibold whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
+                      active ? 'text-noir-950' : 'text-noir-600 hover:text-noir-950 bg-cream/60'
+                    }`}
+                  >
+                    {active && (
+                      <motion.span
+                        layoutId="pkg-page-filter-pill"
+                        transition={{ duration: 0.32, ease: LUXURY_EASE }}
+                        className="absolute inset-0 rounded-full bg-gold-gradient shadow-sm"
+                      />
+                    )}
+                    <span className="relative z-10">{cat.label}</span>
+                  </button>
+                );
+              })}
+            </div>
 
-            <div className="w-full sm:w-auto sm:ml-auto pt-1 sm:pt-0 text-xs text-noir-500 font-medium">
+            <div className="sm:ml-auto text-xs text-noir-500 font-medium shrink-0">
               Showing <span className="font-semibold text-noir-950">{filteredPackages.length}</span>{' '}
               {filteredPackages.length === 1 ? 'journey' : 'journeys'}
             </div>

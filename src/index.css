@@ -8,12 +8,36 @@
     background-color: #faf8f4;
     color: #141311;
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    -webkit-tap-highlight-color: transparent;
   }
 
   body {
     overflow-x: clip;
     background-color: #faf8f4;
+    overscroll-behavior-y: none;
   }
+
+  button,
+  a {
+    touch-action: manipulation;
+  }
+
+  /* Prevent iOS Safari auto-zoom on form input focus */
+  @media (max-width: 639px) {
+    input,
+    select,
+    textarea {
+      font-size: 16px !important;
+    }
+  }
+}
+
+/* Safe area helpers for notched phones */
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
 }
 
 /* Custom luxury scrollbar */

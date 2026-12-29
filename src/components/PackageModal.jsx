@@ -60,6 +60,8 @@ export default function PackageModal({ pkg, onClose, onInquire }) {
             transition={{ duration: 0.35, ease: LUXURY_EASE }}
             className="relative w-full max-w-4xl max-h-[92svh] sm:max-h-[90vh] bg-ivory rounded-t-[28px] sm:rounded-[28px] overflow-hidden shadow-2xl border border-gold-400/40 flex flex-col"
           >
+            {/* Mobile Sheet Drag Handle */}
+            <div className="absolute top-2 left-1/2 -translate-x-1/2 z-20 w-10 h-1 rounded-full bg-ivory/65 sm:hidden" />
             {/* Close Button */}
             <button
               onClick={onClose}
@@ -200,7 +202,7 @@ export default function PackageModal({ pkg, onClose, onInquire }) {
             </div>
 
             {/* Sticky Bottom Bar */}
-            <div className="px-4 sm:px-8 py-3.5 sm:py-4 bg-white border-t border-sand flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="px-4 sm:px-8 py-3.5 sm:py-4 bg-white border-t border-sand flex flex-col sm:flex-row sm:items-center justify-between gap-3 safe-bottom">
               <div className="flex items-baseline justify-between sm:block">
                 <div className="text-[10px] sm:text-[10.5px] uppercase tracking-[0.16em] text-noir-500">
                   Starting Price

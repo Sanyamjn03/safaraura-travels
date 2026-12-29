@@ -145,20 +145,20 @@ export function SectionHeading({
   return (
     <Reveal className={`flex flex-col max-w-2xl ${alignClass}`}>
       {eyebrow && (
-        <div className="flex items-center gap-3 mb-3">
-          <span className="w-8 h-[1px] bg-gold-500/70" />
+        <div className="flex items-center gap-2.5 sm:gap-3 mb-2.5 sm:mb-3">
+          <span className="w-6 sm:w-8 h-[1px] bg-gold-500/70" />
           <span
-            className={`text-[11px] font-semibold uppercase tracking-[0.28em] ${
+            className={`text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.22em] sm:tracking-[0.28em] whitespace-nowrap ${
               dark ? 'text-gold-300' : 'text-gold-700'
             }`}
           >
             {eyebrow}
           </span>
-          {align === 'center' && <span className="w-8 h-[1px] bg-gold-500/70" />}
+          {align === 'center' && <span className="w-6 sm:w-8 h-[1px] bg-gold-500/70" />}
         </div>
       )}
       <h2
-        className={`font-display text-3xl sm:text-4xl lg:text-[44px] leading-[1.15] font-medium tracking-[-0.01em] ${
+        className={`font-display text-[28px] sm:text-4xl lg:text-[44px] leading-[1.16] sm:leading-[1.15] font-medium tracking-[-0.01em] ${
           dark ? 'text-ivory' : 'text-noir-950'
         }`}
       >
@@ -171,7 +171,7 @@ export function SectionHeading({
       </h2>
       {subtitle && (
         <p
-          className={`mt-4 text-[15px] sm:text-base leading-relaxed font-normal ${
+          className={`mt-3 sm:mt-4 text-[14.5px] sm:text-base leading-relaxed font-normal ${
             dark ? 'text-ivory/70' : 'text-noir-600'
           }`}
         >

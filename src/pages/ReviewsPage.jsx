@@ -167,30 +167,32 @@ export default function ReviewsPage({ reviews, onAddReview }) {
           </div>
         </Reveal>
 
-        {/* Category Filter Tabs */}
+        {/* Category Filter Tabs — swipeable on mobile */}
         <Reveal delay={0.18} className="mt-10 sm:mt-12 flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4">
-          <div className="flex flex-wrap gap-1.5 sm:gap-2 p-2 sm:p-1.5 rounded-2xl sm:rounded-full bg-cream border border-sand/80">
-            {REVIEW_FILTERS.map((tab) => {
-              const active = filter === tab;
-              return (
-                <button
-                  key={tab}
-                  onClick={() => setFilter(tab)}
-                  className={`relative px-4 sm:px-5 py-2 rounded-full text-xs sm:text-[13px] font-semibold transition-colors cursor-pointer ${
-                    active ? 'text-noir-950' : 'text-noir-600 hover:text-noir-950'
-                  }`}
-                >
-                  {active && (
-                    <motion.span
-                      layoutId="review-filter-pill"
-                      transition={{ duration: 0.32, ease: LUXURY_EASE }}
-                      className="absolute inset-0 rounded-full bg-gold-gradient shadow-sm"
-                    />
-                  )}
-                  <span className="relative z-10">{tab}</span>
-                </button>
-              );
-            })}
+          <div className="-mx-4 px-4 sm:mx-0 sm:px-0 overflow-x-auto no-scrollbar">
+            <div className="flex flex-nowrap sm:flex-wrap gap-1.5 sm:gap-2 p-1.5 rounded-full bg-cream border border-sand/80 w-max sm:w-auto">
+              {REVIEW_FILTERS.map((tab) => {
+                const active = filter === tab;
+                return (
+                  <button
+                    key={tab}
+                    onClick={() => setFilter(tab)}
+                    className={`relative px-4 sm:px-5 py-2 rounded-full text-[12px] sm:text-[13px] font-semibold whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
+                      active ? 'text-noir-950' : 'text-noir-600 hover:text-noir-950'
+                    }`}
+                  >
+                    {active && (
+                      <motion.span
+                        layoutId="review-filter-pill"
+                        transition={{ duration: 0.32, ease: LUXURY_EASE }}
+                        className="absolute inset-0 rounded-full bg-gold-gradient shadow-sm"
+                      />
+                    )}
+                    <span className="relative z-10">{tab}</span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
           <div className="text-xs text-noir-500 font-medium">
             Showing <span className="font-semibold text-noir-950">{filteredReviews.length}</span>{' '}
@@ -227,8 +229,9 @@ export default function ReviewsPage({ reviews, onAddReview }) {
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.96, y: 36 }}
               transition={{ duration: 0.35, ease: LUXURY_EASE }}
-              className="relative w-full max-w-lg rounded-t-[28px] sm:rounded-[28px] bg-ivory border border-gold-400/50 shadow-2xl p-5 sm:p-8 max-h-[92svh] overflow-y-auto overscroll-contain"
+              className="relative w-full max-w-lg rounded-t-[28px] sm:rounded-[28px] bg-ivory border border-gold-400/50 shadow-2xl p-5 pt-3 sm:p-8 max-h-[92svh] overflow-y-auto overscroll-contain safe-bottom"
             >
+              <div className="w-10 h-1 rounded-full bg-sand mx-auto mb-3 sm:hidden" />
               <button
                 onClick={() => setFormOpen(false)}
                 aria-label="Close review modal"

@@ -308,16 +308,16 @@ export default function HomePage({ onSelectPackage, onOpenInquiry, reviews }) {
           subtitle="Explore our most-loved domestic and international escapes, crafted for effortless comfort and timeless memories."
         />
 
-        {/* Animated Category Pills */}
-        <Reveal delay={0.12} className="mt-8 sm:mt-10 flex justify-center">
-          <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 p-2 sm:p-1.5 rounded-2xl sm:rounded-full bg-cream border border-sand/80">
+        {/* Animated Category Pills — swipeable single row on mobile */}
+        <Reveal delay={0.12} className="mt-8 sm:mt-10 -mx-4 px-4 sm:mx-0 sm:px-0 flex sm:justify-center overflow-x-auto no-scrollbar">
+          <div className="flex flex-nowrap sm:flex-wrap items-center sm:justify-center gap-1.5 sm:gap-2 p-1.5 rounded-full bg-cream border border-sand/80 w-max sm:w-auto mx-auto">
             {CATEGORIES.map((cat) => {
               const active = activeCat === cat.id;
               return (
                 <button
                   key={cat.id}
                   onClick={() => setActiveCat(cat.id)}
-                  className={`relative px-3.5 sm:px-5 py-2 rounded-full text-[11.5px] sm:text-[13px] font-semibold transition-colors cursor-pointer ${
+                  className={`relative px-4 sm:px-5 py-2 rounded-full text-[12px] sm:text-[13px] font-semibold whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
                     active ? 'text-noir-950' : 'text-noir-600 hover:text-noir-950'
                   }`}
                 >
@@ -484,8 +484,8 @@ export default function HomePage({ onSelectPackage, onOpenInquiry, reviews }) {
               subtitle="Over 94% five-star reviews from couples, families, and luxury explorers who traveled with SafarAura Travels."
             />
 
-            {/* Carousel Controls */}
-            <div className="flex items-center gap-3">
+            {/* Carousel Controls (Desktop/Tablet) */}
+            <div className="hidden md:flex items-center gap-3">
               <button
                 onClick={() => setReviewSlide((s) => Math.max(0, s - 1))}
                 disabled={reviewSlide === 0}
@@ -505,7 +505,23 @@ export default function HomePage({ onSelectPackage, onOpenInquiry, reviews }) {
             </div>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {/* Mobile Native Swipe Snap Carousel */}
+          <div className="md:hidden mt-8 -mx-4 px-4 flex gap-4 overflow-x-auto snap-x snap-mandatory no-scrollbar pb-2">
+            {featuredReviews.map((rev, idx) => (
+              <div
+                key={rev.id}
+                className="w-[85vw] max-w-[340px] shrink-0 snap-center"
+              >
+                <ReviewCard review={rev} featured={idx === 0} index={0} />
+              </div>
+            ))}
+          </div>
+          <div className="md:hidden mt-3 text-center text-[11px] uppercase tracking-[0.2em] text-noir-500 font-medium">
+            ← Swipe for more stories →
+          </div>
+
+          {/* Desktop/Tablet 3-Card Carousel */}
+          <div className="hidden md:grid mt-12 grid-cols-2 lg:grid-cols-3 gap-6">
             <AnimatePresence mode="wait">
               {featuredReviews
                 .slice(reviewSlide, reviewSlide + visibleReviewCount)

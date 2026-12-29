@@ -7,6 +7,7 @@ import Footer from './components/Footer';
 import PackageModal from './components/PackageModal';
 import InquiryModal from './components/InquiryModal';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
+import MobileBottomNav from './components/MobileBottomNav';
 import {
   PageTransition,
   ScrollProgressBar,
@@ -153,6 +154,7 @@ export default function App() {
         />
 
         <FloatingWhatsApp />
+        <MobileBottomNav onOpenInquiry={handleOpenInquiry} />
       </div>
     </MotionConfig>
   );

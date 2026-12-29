@@ -23,7 +23,7 @@ export default function Footer({ onOpenInquiry }) {
       {/* Subtle warm radial glow */}
       <div className="pointer-events-none absolute -top-40 left-1/2 -translate-x-1/2 w-[720px] h-[360px] bg-gold-500/10 rounded-full blur-3xl" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-8 pt-14 sm:pt-20 pb-20 sm:pb-12">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-8 pt-14 sm:pt-20 pb-36 lg:pb-12">
         {/* Top CTA strip */}
         <div className="rounded-[24px] sm:rounded-[28px] border border-gold-500/25 bg-noir-900/70 backdrop-blur p-6 sm:p-10 mb-12 sm:mb-16 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
           <div className="max-w-xl">

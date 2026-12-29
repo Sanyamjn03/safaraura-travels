@@ -60,12 +60,13 @@ export default function InquiryModal({ isOpen, initialDestination = '', onClose 
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.96, y: 36 }}
             transition={{ duration: 0.35, ease: LUXURY_EASE }}
-            className="relative w-full max-w-lg max-h-[92svh] overflow-y-auto overscroll-contain rounded-t-[28px] sm:rounded-[28px] bg-ivory border border-gold-400/40 shadow-2xl"
+            className="relative w-full max-w-lg max-h-[92svh] overflow-y-auto overscroll-contain rounded-t-[28px] sm:rounded-[28px] bg-ivory border border-gold-400/40 shadow-2xl safe-bottom"
           >
+            <div className="w-10 h-1 rounded-full bg-sand mx-auto mt-2.5 sm:hidden" />
             <button
               onClick={onClose}
               aria-label="Close inquiry modal"
-              className="sticky sm:absolute top-4 right-4 ml-auto mt-4 mr-4 sm:m-0 z-10 w-9 h-9 rounded-full bg-cream hover:bg-champagne flex items-center justify-center text-noir-800 transition-colors cursor-pointer"
+              className="sticky sm:absolute top-3 sm:top-4 right-4 ml-auto mt-1 sm:m-0 mr-4 z-10 w-9 h-9 rounded-full bg-cream hover:bg-champagne flex items-center justify-center text-noir-800 transition-colors cursor-pointer"
             >
               <X className="w-4 h-4" />
             </button>
